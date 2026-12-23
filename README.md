@@ -1,24 +1,30 @@
-<img src="https://github.com/nazrawimedhin/nazrawimedhin/blob/main/banner.png"/>
+<div align="center">
+  <p>
+    <img alt="Location" src="https://img.shields.io/badge/Location-Seattle,_WA-67DC8B?style=for-the-badge&labelColor=111729" />
+    <img alt="Availability" src="https://img.shields.io/badge/Status-Open_to_Work-67DC8B?style=for-the-badge&labelColor=111729" />
+    <a href="https://temarishare.com">
+      <img alt="TemariShare" src="https://img.shields.io/badge/TemariShare-3K%2B_Monthly_Users-67DC8B?style=for-the-badge&labelColor=111729" />
+    </a>
+  </p>
+</div>
 
-A Front-End Developer with good knowledge of Front-End technologies and a decent amount of experience in developing web applications.
-I am a fast learner, constantly trying to keep up with new trends, and open to learning new technologies.
+<img src="https://github.com/nazrawimedhin/nazrawimedhin/blob/main/profile-banner-seattle-green.png"/>
+
+<p align="center">I develop responsive, user-focused web applications using React, Next.js and TypeScript, turning ideas into practical products.</p>
 
 <div align="center">
   <p>
-    <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-    <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-    <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
+    <img alt="React" src="https://img.shields.io/badge/React-111729?style=for-the-badge&logo=react&logoColor=61DAFB" />
+    <img alt="Next" src="https://img.shields.io/badge/Next-111729?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+    <img alt="Typescript" src="https://img.shields.io/badge/TypeScript-111729?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+    <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind_CSS-111729?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
   </p>
-
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180px" align="center" src="https://github-readme-stats.vercel.app/api?username=nazrawimedhin&show_icons=true&theme=jolly&layout=compact" />
-  </a>
-  <a href="https://github.com/anuraghazra/convoychat">
-    <img height="180px" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazrawimedhin&langs_count=8&theme=jolly&layout=compact" />
-  </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/nazrawimunea" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="https://twitter.com/MedhinNazrawi" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
+    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-111729?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+    <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-111729?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+    <img alt="Git" src="https://img.shields.io/badge/Git-111729?style=for-the-badge&logo=git&logoColor=F05032" />
+    <img alt="Figma" src="https://img.shields.io/badge/Figma-111729?style=for-the-badge&logo=figma&logoColor=F24E1E" />
   </p>
+
 </div>
