@@ -1,4 +1,4 @@
-<p align="center"><strong>I develop responsive, user-focused web applications using React, Next.js and TypeScript, turning ideas into practical products.</strong>
+<p align="center">I develop responsive, user-focused web applications using React, Next.js and TypeScript, turning ideas into practical products.
 </p>
 
 <div align="center">
