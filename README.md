@@ -1,7 +1,8 @@
-<p align="center">I develop responsive, user-focused web applications using React, Next.js and TypeScript, turning ideas into practical products.</p>
+<p align="center">I develop responsive, user-focused web applications using React, Next.js and TypeScript, turning ideas into practical products.
+</p>
 
 <div style="display: flex; align: center; justify-content: center; gap: 20px;">
-  <p>Check out my best project</p>
+  <p style="color: #05df72">Check out my best project</p>
   <p>
     <a href="https://temarishare.com">
       <img alt="TemariShare" src="https://img.shields.io/badge/TemariShare-3K%2B_Monthly_Users-67DC8B?style=for-the-badge&labelColor=111729" />
